@@ -1,1639 +1,2024 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trifault TP — Travaux Publics depuis 1987</title>
-<meta name="description" content="Trifault TP, entreprise de travaux publics à Marolles-les-Braults en Sarthe. Terrassement, VRD, assainissement, démolition depuis 1987.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/* ========== VARIABLES ========== */
-:root {
-  --green: #308F4A;
-  --green-dark: #246E38;
-  --green-light: #3AA85A;
-  --gray-dark: #585656;
-  --gray-mid: #7D796F;
-  --gray-light: #E4E0DD;
-  --yellow: #FFDD00;
-  --yellow-soft: rgba(255, 221, 0, 0.15);
-  --black: #1A1A1A;
-  --white: #FFFFFF;
-  --off-white: #F7F7F7;
-  --font-heading: 'Bebas Neue', sans-serif;
-  --font-body: 'Inter', sans-serif;
-  --max-width: 1320px;
-  --section-pad: clamp(60px, 10vw, 120px);
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trifault TP — Travaux Publics depuis 1987</title>
+  <meta name="description"
+    content="Trifault TP, entreprise de travaux publics à Marolles-les-Braults en Sarthe. Terrassement, VRD, assainissement, démolition depuis 1987.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    /* ========== VARIABLES ========== */
+    :root {
+      --green: #308F4A;
+      --green-dark: #246E38;
+      --green-light: #3AA85A;
+      --gray-dark: #585656;
+      --gray-mid: #7D796F;
+      --gray-light: #E4E0DD;
+      --yellow: #FFDD00;
+      --yellow-soft: rgba(255, 221, 0, 0.15);
+      --black: #1A1A1A;
+      --white: #FFFFFF;
+      --off-white: #F7F7F7;
+      --font-heading: 'Bebas Neue', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --max-width: 1320px;
+      --section-pad: clamp(60px, 10vw, 120px);
+    }
 
-/* ========== RESET ========== */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body {
-  font-family: var(--font-body);
-  color: var(--black);
-  background: var(--off-white);
-  line-height: 1.6;
-  overflow-x: hidden;
-  overflow-wrap: break-word;
-}
-img { max-width: 100%; height: auto; display: block; }
-a { text-decoration: none; color: inherit; }
-ul { list-style: none; }
-button { border: none; cursor: pointer; font-family: inherit; }
+    /* ========== RESET ========== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-/* ========== UTILITIES ========== */
-.container {
-  width: 100%;
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 0 clamp(16px, 4vw, 40px);
-}
-.sr-only {
-  position: absolute; width: 1px; height: 1px;
-  padding: 0; margin: -1px; overflow: hidden;
-  clip: rect(0,0,0,0); border: 0;
-}
-.reveal {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-}
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-.reveal-left {
-  opacity: 0;
-  transform: translateX(-60px);
-  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-}
-.reveal-left.visible {
-  opacity: 1;
-  transform: translateX(0);
-}
-.reveal-right {
-  opacity: 0;
-  transform: translateX(60px);
-  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-}
-.reveal-right.visible {
-  opacity: 1;
-  transform: translateX(0);
-}
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
 
-/* ========== TAG / LABEL ========== */
-.tag {
-  display: inline-block;
-  font-family: var(--font-heading);
-  font-size: clamp(0.75rem, 1.5vw, 0.875rem);
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--green);
-  background: var(--yellow-soft);
-  padding: 6px 16px;
-  border-left: 3px solid var(--yellow);
-}
+    body {
+      font-family: var(--font-body);
+      color: var(--black);
+      background: var(--off-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
+    }
 
-/* ========== SECTION TITLE ========== */
-.section-title {
-  font-family: var(--font-heading);
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
-  line-height: 1;
-  letter-spacing: 2px;
-  color: var(--black);
-  margin-bottom: 24px;
-}
-.section-title span {
-  color: var(--green);
-}
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
 
-/* ========== BUTTONS ========== */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-heading);
-  font-size: 1.125rem;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  padding: 16px 36px;
-  transition: all 0.3s ease;
-  min-height: 48px;
-}
-.btn-primary {
-  background: var(--green);
-  color: var(--white);
-  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
-}
-.btn-primary:hover {
-  background: var(--green-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(48,143,74,0.3);
-}
-.btn-outline {
-  background: transparent;
-  color: var(--white);
-  border: 2px solid var(--white);
-  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
-}
-.btn-outline:hover {
-  background: var(--white);
-  color: var(--black);
-}
-.btn-dark {
-  background: var(--black);
-  color: var(--white);
-  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
-}
-.btn-dark:hover {
-  background: var(--gray-dark);
-  transform: translateY(-2px);
-}
-.btn svg {
-  width: 18px;
-  height: 18px;
-  transition: transform 0.3s ease;
-}
-.btn:hover svg {
-  transform: translateX(4px);
-}
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
 
-/* ========== HEADER ========== */
-.header {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  z-index: 1000;
-  background: rgba(26, 26, 26, 0.9);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  transition: background 0.3s ease, box-shadow 0.3s ease;
-}
-.header.scrolled {
-  background: rgba(26, 26, 26, 0.97);
-  box-shadow: 0 2px 20px rgba(0,0,0,0.3);
-}
-.header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px clamp(16px, 4vw, 40px);
-  max-width: var(--max-width);
-  margin: 0 auto;
-}
-.header-logo img {
-  height: 50px;
-  width: auto;
-}
-.nav-desktop {
-  display: none;
-}
-.nav-desktop a {
-  font-family: var(--font-heading);
-  font-size: 1.125rem;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--white);
-  padding: 8px 4px;
-  position: relative;
-  transition: color 0.3s;
-}
-.nav-desktop a::after {
-  content: '';
-  position: absolute;
-  bottom: 0; left: 0;
-  width: 0; height: 2px;
-  background: var(--green);
-  transition: width 0.3s ease;
-}
-.nav-desktop a:hover { color: var(--green); }
-.nav-desktop a:hover::after { width: 100%; }
+    ul {
+      list-style: none;
+    }
 
-.header-cta {
-  display: none;
-}
-.header-cta a {
-  font-family: var(--font-heading);
-  font-size: 0.95rem;
-  letter-spacing: 2px;
-  color: var(--black);
-  background: var(--yellow);
-  padding: 10px 22px;
-  transition: all 0.3s;
-}
-.header-cta a:hover {
-  background: var(--white);
-}
+    button {
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
 
-/* Hamburger */
-.hamburger {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  background: none;
-  padding: 8px;
-  min-width: 44px;
-  min-height: 44px;
-  align-items: center;
-  justify-content: center;
-}
-.hamburger span {
-  display: block;
-  width: 28px;
-  height: 2px;
-  background: var(--white);
-  transition: all 0.3s ease;
-  transform-origin: center;
-}
-.hamburger.active span:nth-child(1) {
-  transform: translateY(8px) rotate(45deg);
-}
-.hamburger.active span:nth-child(2) {
-  opacity: 0;
-}
-.hamburger.active span:nth-child(3) {
-  transform: translateY(-8px) rotate(-45deg);
-}
+    /* ========== UTILITIES ========== */
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 clamp(16px, 4vw, 40px);
+    }
 
-/* Mobile menu */
-.mobile-menu {
-  position: fixed;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(26, 26, 26, 0.98);
-  z-index: 999;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  transform: translateX(100%);
-  transition: transform 0.4s cubic-bezier(0.77, 0, 0.18, 1);
-}
-.mobile-menu.open {
-  transform: translateX(0);
-}
-.mobile-menu a {
-  font-family: var(--font-heading);
-  font-size: clamp(1.5rem, 5vw, 2.5rem);
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--white);
-  padding: 12px 24px;
-  transition: color 0.3s;
-}
-.mobile-menu a:hover { color: var(--green); }
-.mobile-menu .mobile-phone {
-  margin-top: 32px;
-  font-family: var(--font-body);
-  font-size: 1rem;
-  color: var(--yellow);
-  letter-spacing: 1px;
-}
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
 
-/* ========== HERO ========== */
-.hero {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-.hero-visual {
-  position: relative;
-  min-height: 100vh;
-  min-height: 100dvh;
-  display: flex;
-  align-items: flex-end;
-  overflow: hidden;
-}
-.hero-visual .hero-bg {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-}
-.hero-bg img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transform: scale(1.05);
-  animation: heroZoom 20s ease-in-out infinite alternate;
-}
-@keyframes heroZoom {
-  0% { transform: scale(1.05); }
-  100% { transform: scale(1.15); }
-}
-.hero-visual .hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to top,
-    rgba(26,26,26,0.95) 0%,
-    rgba(26,26,26,0.6) 40%,
-    rgba(26,26,26,0.3) 70%,
-    rgba(26,26,26,0.4) 100%
-  );
-  z-index: 1;
-}
-.hero-content {
-  position: relative;
-  z-index: 2;
-  padding: 0 clamp(16px, 4vw, 40px) clamp(60px, 10vw, 100px);
-  max-width: var(--max-width);
-  margin: 0 auto;
-  width: 100%;
-}
-.hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(48,143,74,0.2);
-  border: 1px solid rgba(48,143,74,0.4);
-  padding: 8px 20px;
-  margin-bottom: 24px;
-  font-family: var(--font-heading);
-  font-size: 0.9rem;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--green-light);
-}
-.hero-badge::before {
-  content: '';
-  width: 8px; height: 8px;
-  background: var(--green);
-  border-radius: 50%;
-  animation: pulse 2s ease-in-out infinite;
-}
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(1.5); }
-}
-.hero h1 {
-  font-family: var(--font-heading);
-  font-size: clamp(2.2rem, 8vw, 7.5rem);
-  line-height: 0.95;
-  color: var(--white);
-  letter-spacing: clamp(1px, 0.3vw, 3px);
-  margin-bottom: 12px;
-}
-.hero h1 .accent {
-  color: var(--yellow);
-  display: block;
-}
-.hero-sub {
-  font-size: clamp(1rem, 2.5vw, 1.25rem);
-  color: rgba(255,255,255,0.7);
-  max-width: 600px;
-  margin-bottom: 40px;
-  line-height: 1.7;
-}
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-}
-.hero-stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1px;
-  background: rgba(255,255,255,0.1);
-  width: 100%;
-}
-.hero-stat {
-  background: var(--black);
-  padding: clamp(20px, 3vw, 32px);
-  text-align: center;
-}
-.hero-stat-number {
-  font-family: var(--font-heading);
-  font-size: clamp(1.8rem, 4vw, 3.5rem);
-  color: var(--yellow);
-  line-height: 1;
-  white-space: nowrap;
-}
-.hero-stat-label {
-  font-size: 0.8rem;
-  color: rgba(255,255,255,0.6);
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  margin-top: 8px;
-}
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
 
-/* ========== SERVICES ========== */
-.services {
-  padding: var(--section-pad) 0;
-  background: var(--white);
-}
-.services-header {
-  margin-bottom: 60px;
-}
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-}
-.service-card {
-  position: relative;
-  background: var(--off-white);
-  padding: 40px 32px;
-  border: 1px solid transparent;
-  transition: all 0.4s ease;
-  overflow: hidden;
-}
-.service-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0;
-  width: 4px; height: 0;
-  background: var(--green);
-  transition: height 0.4s ease;
-}
-.service-card:hover {
-  border-color: var(--green);
-  transform: translateY(-4px);
-  box-shadow: 0 16px 48px rgba(0,0,0,0.08);
-}
-.service-card:hover::before {
-  height: 100%;
-}
-.service-icon {
-  width: 56px; height: 56px;
-  background: var(--green);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 24px;
-  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
-}
-.service-icon svg {
-  width: 28px; height: 28px;
-  color: var(--white);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.service-card h3 {
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  letter-spacing: 1px;
-  margin-bottom: 12px;
-  color: var(--black);
-}
-.service-card p {
-  font-size: 0.95rem;
-  color: var(--gray-mid);
-  line-height: 1.7;
-}
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
-/* ========== ABOUT ========== */
-.about {
-  padding: var(--section-pad) 0;
-  background: var(--black);
-  color: var(--white);
-  position: relative;
-  overflow: hidden;
-}
-.about::before {
-  content: '1987';
-  position: absolute;
-  top: -40px;
-  right: -20px;
-  font-family: var(--font-heading);
-  font-size: clamp(8rem, 25vw, 20rem);
-  color: rgba(255,255,255,0.03);
-  line-height: 1;
-  pointer-events: none;
-}
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 48px;
-  align-items: center;
-}
-.about-images {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-.about-img {
-  overflow: hidden;
-  position: relative;
-}
-.about-img:first-child {
-  grid-row: span 2;
-}
-.about-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.6s ease;
-}
-.about-img:hover img {
-  transform: scale(1.05);
-}
-.about-text .tag {
-  margin-bottom: 20px;
-}
-.about-text .section-title {
-  color: var(--white);
-  margin-bottom: 24px;
-}
-.about-text p {
-  color: rgba(255,255,255,0.7);
-  font-size: 1rem;
-  line-height: 1.8;
-  margin-bottom: 32px;
-}
-.about-values {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-.about-value {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-}
-.about-value-icon {
-  width: 40px; height: 40px;
-  min-width: 40px;
-  background: rgba(48,143,74,0.15);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--green-light);
-}
-.about-value-icon svg {
-  width: 20px; height: 20px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.about-value h4 {
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  letter-spacing: 1px;
-  margin-bottom: 2px;
-}
-.about-value p {
-  font-size: 0.85rem;
-  margin-bottom: 0;
-  line-height: 1.5;
-}
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-60px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
 
-/* ========== GALLERY ========== */
-.gallery {
-  padding: var(--section-pad) 0;
-  background: var(--off-white);
-}
-.gallery-header {
-  margin-bottom: 48px;
-}
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 16px;
-}
-.gallery-item {
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: 4/3;
-  cursor: pointer;
-}
-.gallery-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.6s ease;
-}
-.gallery-item::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(26,26,26,0.7), transparent 60%);
-  opacity: 0;
-  transition: opacity 0.4s ease;
-}
-.gallery-item:hover img {
-  transform: scale(1.08);
-}
-.gallery-item:hover::after {
-  opacity: 1;
-}
-.gallery-item-label {
-  position: absolute;
-  bottom: 0; left: 0; right: 0;
-  padding: 20px;
-  color: var(--white);
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  letter-spacing: 1px;
-  z-index: 1;
-  transform: translateY(20px);
-  opacity: 0;
-  transition: all 0.4s ease;
-}
-.gallery-item:hover .gallery-item-label {
-  transform: translateY(0);
-  opacity: 1;
-}
+    .reveal-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
 
-/* ========== EQUIPMENT ========== */
-.equipment {
-  padding: var(--section-pad) 0;
-  background: var(--gray-dark);
-  color: var(--white);
-}
-.equipment-header {
-  margin-bottom: 48px;
-}
-.equipment-header .section-title {
-  color: var(--white);
-}
-.equipment-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 16px;
-}
-.equipment-item {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 20px 24px;
-  background: rgba(255,255,255,0.05);
-  border-left: 3px solid var(--green);
-  transition: all 0.3s ease;
-}
-.equipment-item:hover {
-  background: rgba(255,255,255,0.1);
-  transform: translateX(8px);
-}
-.equipment-item svg {
-  width: 24px; height: 24px;
-  min-width: 24px;
-  color: var(--yellow);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-}
-.equipment-item span {
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  letter-spacing: 1px;
-}
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(60px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
 
-/* ========== REFERENCES ========== */
-.references {
-  padding: var(--section-pad) 0;
-  background: var(--white);
-}
-.references-header {
-  margin-bottom: 48px;
-}
-.references-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 24px;
-}
-.reference-card {
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: 16/10;
-}
-.reference-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.6s ease;
-}
-.reference-card-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(26,26,26,0.9), rgba(26,26,26,0.1) 70%);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 32px;
-}
-.reference-card h3 {
-  font-family: var(--font-heading);
-  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
-  letter-spacing: 1px;
-  color: var(--white);
-  margin-bottom: 8px;
-}
-.reference-card p {
-  font-size: 0.85rem;
-  color: rgba(255,255,255,0.6);
-}
-.reference-card:hover img {
-  transform: scale(1.05);
-}
+    .reveal-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
 
-/* ========== RECRUITMENT ========== */
-.recruitment {
-  padding: var(--section-pad) 0;
-  background: var(--green);
-  color: var(--white);
-  position: relative;
-  overflow: hidden;
-}
-.recruitment::before {
-  content: '';
-  position: absolute;
-  top: -50%; right: -20%;
-  width: 600px; height: 600px;
-  border: 2px solid rgba(255,255,255,0.08);
-  border-radius: 50%;
-  pointer-events: none;
-}
-.recruitment-inner {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 40px;
-  align-items: center;
-}
-.recruitment-text h2 {
-  font-family: var(--font-heading);
-  font-size: clamp(2rem, 5vw, 3.5rem);
-  letter-spacing: 2px;
-  margin-bottom: 24px;
-  line-height: 1;
-}
-.recruitment-text p {
-  font-size: 1rem;
-  line-height: 1.8;
-  opacity: 0.9;
-  margin-bottom: 16px;
-}
-.recruitment-text ul {
-  margin-bottom: 24px;
-}
-.recruitment-text ul li {
-  padding: 6px 0 6px 24px;
-  position: relative;
-  font-size: 0.95rem;
-  opacity: 0.9;
-}
-.recruitment-text ul li::before {
-  content: '';
-  position: absolute;
-  left: 0; top: 14px;
-  width: 12px; height: 2px;
-  background: var(--yellow);
-}
-.recruitment-contact {
-  background: rgba(0,0,0,0.15);
-  padding: 32px;
-}
-.recruitment-contact h3 {
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  letter-spacing: 1px;
-  margin-bottom: 16px;
-}
-.recruitment-contact p {
-  font-size: 0.95rem;
-  opacity: 0.9;
-  margin-bottom: 8px;
-}
-.recruitment-contact a {
-  color: var(--yellow);
-  transition: opacity 0.3s;
-}
-.recruitment-contact a:hover { opacity: 0.7; }
+    /* ========== TAG / LABEL ========== */
+    .tag {
+      display: inline-block;
+      font-family: var(--font-heading);
+      font-size: clamp(0.75rem, 1.5vw, 0.875rem);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green);
+      background: var(--yellow-soft);
+      padding: 6px 16px;
+      border-left: 3px solid var(--yellow);
+    }
 
-/* ========== CTA ========== */
-.cta-section {
-  padding: clamp(60px, 10vw, 100px) 0;
-  background-image: url('https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/cf73af63b572468abbdc0dffebb3675f-7a21cabd-f0094c76-1920w.jpg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  position: relative;
-}
-.cta-section::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: rgba(26,26,26,0.85);
-}
-.cta-inner {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto;
-}
-.cta-inner h2 {
-  font-family: var(--font-heading);
-  font-size: clamp(2rem, 5vw, 3.5rem);
-  color: var(--white);
-  letter-spacing: 2px;
-  margin-bottom: 16px;
-  line-height: 1.1;
-}
-.cta-inner p {
-  color: rgba(255,255,255,0.7);
-  font-size: 1.05rem;
-  margin-bottom: 36px;
-  line-height: 1.7;
-}
+    /* ========== SECTION TITLE ========== */
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1;
+      letter-spacing: 2px;
+      color: var(--black);
+      margin-bottom: 24px;
+    }
 
-/* ========== CONTACT ========== */
-.contact {
-  padding: var(--section-pad) 0;
-  background: var(--off-white);
-}
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 48px;
-}
-.contact-info-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 20px;
-}
-.contact-card {
-  background: var(--white);
-  padding: 32px;
-  border-bottom: 3px solid var(--green);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.contact-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 32px rgba(0,0,0,0.08);
-}
-.contact-card-icon {
-  width: 48px; height: 48px;
-  background: var(--green);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
-  clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 6px, 100% 100%, 6px 100%, 0 calc(100% - 6px));
-}
-.contact-card-icon svg {
-  width: 22px; height: 22px;
-  color: var(--white);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.contact-card h3 {
-  font-family: var(--font-heading);
-  font-size: 1.15rem;
-  letter-spacing: 1px;
-  margin-bottom: 8px;
-}
-.contact-card p, .contact-card a {
-  font-size: 0.95rem;
-  color: var(--gray-mid);
-  line-height: 1.6;
-}
-.contact-card a {
-  display: block;
-  transition: color 0.3s;
-}
-.contact-card a:hover { color: var(--green); }
-.contact-map {
-  width: 100%;
-  aspect-ratio: 16/9;
-  background: var(--gray-light);
-  overflow: hidden;
-}
-.contact-map iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  filter: grayscale(0.5);
-  transition: filter 0.4s ease;
-}
-.contact-map:hover iframe {
-  filter: grayscale(0);
-}
+    .section-title span {
+      color: var(--green);
+    }
 
-/* ========== FOOTER ========== */
-.footer {
-  background: var(--black);
-  color: rgba(255,255,255,0.6);
-  padding: 60px 0 0;
-}
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 40px;
-  margin-bottom: 48px;
-}
-.footer-brand img {
-  height: 48px;
-  margin-bottom: 16px;
-  filter: brightness(0) invert(1);
-}
-.footer-brand p {
-  font-size: 0.9rem;
-  line-height: 1.7;
-}
-.footer-nav h4,
-.footer-contact h4 {
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  letter-spacing: 2px;
-  color: var(--white);
-  margin-bottom: 20px;
-}
-.footer-nav a {
-  display: block;
-  padding: 6px 0;
-  font-size: 0.9rem;
-  transition: color 0.3s, padding-left 0.3s;
-}
-.footer-nav a:hover {
-  color: var(--green-light);
-  padding-left: 8px;
-}
-.footer-contact p {
-  font-size: 0.9rem;
-  margin-bottom: 8px;
-}
-.footer-contact a { transition: color 0.3s; }
-.footer-contact a:hover { color: var(--green-light); }
-.footer-social {
-  display: flex;
-  gap: 12px;
-  margin-top: 16px;
-}
-.footer-social a {
-  width: 40px; height: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(255,255,255,0.05);
-  transition: all 0.3s;
-}
-.footer-social a:hover {
-  background: var(--green);
-  color: var(--white);
-}
-.footer-social svg {
-  width: 18px; height: 18px;
-  fill: currentColor;
-}
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.08);
-  padding: 24px 0;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 0.8rem;
-}
-.footer-bottom a {
-  transition: color 0.3s;
-}
-.footer-bottom a:hover {
-  color: var(--white);
-}
+    /* ========== BUTTONS ========== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-heading);
+      font-size: 1.125rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 16px 36px;
+      transition: all 0.3s ease;
+      min-height: 48px;
+    }
 
-/* ========== RESPONSIVE ========== */
-@media (min-width: 768px) {
-  .nav-desktop {
-    display: flex;
-    gap: clamp(16px, 2.5vw, 32px);
-  }
-  .header-cta {
-    display: block;
-  }
-  .hamburger {
-    display: none;
-  }
-  .about-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 64px;
-  }
-  .recruitment-inner {
-    grid-template-columns: 1.2fr 0.8fr;
-  }
-  .contact-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
+    .btn-primary {
+      background: var(--green);
+      color: var(--white);
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+    }
 
-@media (min-width: 1024px) {
-  .gallery-grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
-  .gallery-item:first-child {
-    grid-column: span 2;
-    grid-row: span 2;
-  }
-}
+    .btn-primary:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(48, 143, 74, 0.3);
+    }
 
-@media (max-width: 767px) {
-  .hero-stats {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .hero-stat {
-    padding: clamp(16px, 3vw, 24px);
-  }
-  .hero-stat-number {
-    font-size: clamp(1.5rem, 6vw, 2.5rem);
-  }
-  .hero-stat-label {
-    font-size: 0.7rem;
-    letter-spacing: 1px;
-  }
-  .about-values {
-    grid-template-columns: 1fr;
-  }
-  .services-grid {
-    grid-template-columns: 1fr;
-  }
-  .gallery-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-  .equipment-list {
-    grid-template-columns: 1fr;
-  }
-  .references-grid {
-    grid-template-columns: 1fr;
-  }
-  .contact-info-cards {
-    grid-template-columns: 1fr;
-  }
-  .btn {
-    font-size: 1rem;
-    padding: 14px 24px;
-  }
-  .section-title {
-    font-size: clamp(2rem, 8vw, 3rem);
-  }
-}
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid var(--white);
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+    }
 
-@media (max-width: 480px) {
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
-  .hero-actions {
-    flex-direction: column;
-  }
-  .hero-actions .btn {
-    width: 100%;
-    justify-content: center;
-  }
-  .hero-sub {
-    font-size: 0.9rem;
-  }
-  .hero-badge {
-    font-size: 0.75rem;
-    padding: 6px 14px;
-  }
-}
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--black);
+    }
 
-/* ========== REDUCED MOTION ========== */
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
-  }
-  .hero-bg img { transform: none; animation: none; }
-  .reveal, .reveal-left, .reveal-right {
-    opacity: 1; transform: none;
-  }
-}
-</style>
+    .btn-dark {
+      background: var(--black);
+      color: var(--white);
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+    }
+
+    .btn-dark:hover {
+      background: var(--gray-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      transition: transform 0.3s ease;
+    }
+
+    .btn:hover svg {
+      transform: translateX(4px);
+    }
+
+    /* ========== HEADER ========== */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(26, 26, 26, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .header.scrolled {
+      background: rgba(26, 26, 26, 0.97);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px clamp(16px, 4vw, 40px);
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .header-logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    .nav-desktop {
+      display: none;
+    }
+
+    .nav-desktop a {
+      font-family: var(--font-heading);
+      font-size: 1.125rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--white);
+      padding: 8px 4px;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    .nav-desktop a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--green);
+      transition: width 0.3s ease;
+    }
+
+    .nav-desktop a:hover {
+      color: var(--green);
+    }
+
+    .nav-desktop a:hover::after {
+      width: 100%;
+    }
+
+    .header-cta {
+      display: none;
+    }
+
+    .header-cta a {
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      color: var(--black);
+      background: var(--yellow);
+      padding: 10px 22px;
+      transition: all 0.3s;
+    }
+
+    .header-cta a:hover {
+      background: var(--white);
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: none;
+      padding: 8px;
+      min-width: 44px;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 28px;
+      height: 2px;
+      background: var(--white);
+      transition: all 0.3s ease;
+      transform-origin: center;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Mobile menu */
+    .mobile-menu {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(26, 26, 26, 0.98);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.77, 0, 0.18, 1);
+    }
+
+    .mobile-menu.open {
+      transform: translateX(0);
+    }
+
+    .mobile-menu a {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 5vw, 2.5rem);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--white);
+      padding: 12px 24px;
+      transition: color 0.3s;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--green);
+    }
+
+    .mobile-menu .mobile-phone {
+      margin-top: 32px;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      color: var(--yellow);
+      letter-spacing: 1px;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+
+    .hero-visual .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.05);
+      animation: heroZoom 20s ease-in-out infinite alternate;
+    }
+
+    @keyframes heroZoom {
+      0% {
+        transform: scale(1.05);
+      }
+
+      100% {
+        transform: scale(1.15);
+      }
+    }
+
+    .hero-visual .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top,
+          rgba(26, 26, 26, 0.95) 0%,
+          rgba(26, 26, 26, 0.6) 40%,
+          rgba(26, 26, 26, 0.3) 70%,
+          rgba(26, 26, 26, 0.4) 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 clamp(16px, 4vw, 40px) clamp(60px, 10vw, 100px);
+      max-width: var(--max-width);
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(48, 143, 74, 0.2);
+      border: 1px solid rgba(48, 143, 74, 0.4);
+      padding: 8px 20px;
+      margin-bottom: 24px;
+      font-family: var(--font-heading);
+      font-size: 0.9rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green-light);
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.5);
+      }
+    }
+
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 8vw, 7.5rem);
+      line-height: 0.95;
+      color: var(--white);
+      letter-spacing: clamp(1px, 0.3vw, 3px);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 .accent {
+      color: var(--yellow);
+      display: block;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      color: rgba(255, 255, 255, 0.7);
+      max-width: 600px;
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: rgba(255, 255, 255, 0.1);
+      width: 100%;
+    }
+
+    .hero-stat {
+      background: var(--black);
+      padding: clamp(20px, 3vw, 32px);
+      text-align: center;
+    }
+
+    .hero-stat-number {
+      font-family: var(--font-heading);
+      font-size: clamp(1.8rem, 4vw, 3.5rem);
+      color: var(--yellow);
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .hero-stat-label {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.6);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-top: 8px;
+    }
+
+    /* ========== SERVICES ========== */
+    .services {
+      padding: var(--section-pad) 0;
+      background: var(--white);
+    }
+
+    .services-header {
+      margin-bottom: 60px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      background: var(--off-white);
+      padding: 40px 32px;
+      border: 1px solid transparent;
+      transition: all 0.4s ease;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 0;
+      background: var(--green);
+      transition: height 0.4s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--green);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+    }
+
+    .service-card:hover::before {
+      height: 100%;
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+    }
+
+    .service-icon svg {
+      width: 28px;
+      height: 28px;
+      color: var(--white);
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+      color: var(--black);
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: var(--gray-mid);
+      line-height: 1.7;
+    }
+
+    /* ========== ABOUT ========== */
+    .about {
+      padding: var(--section-pad) 0;
+      background: var(--black);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about::before {
+      content: '1987';
+      position: absolute;
+      top: -40px;
+      right: -20px;
+      font-family: var(--font-heading);
+      font-size: clamp(8rem, 25vw, 20rem);
+      color: rgba(255, 255, 255, 0.03);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .about-images {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .about-img {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .about-img:first-child {
+      grid-row: span 2;
+    }
+
+    .about-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .about-img:hover img {
+      transform: scale(1.05);
+    }
+
+    .about-text .tag {
+      margin-bottom: 20px;
+    }
+
+    .about-text .section-title {
+      color: var(--white);
+      margin-bottom: 24px;
+    }
+
+    .about-text p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+
+    .about-values {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .about-value {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .about-value-icon {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      background: rgba(48, 143, 74, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--green-light);
+    }
+
+    .about-value-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .about-value h4 {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+      margin-bottom: 2px;
+    }
+
+    .about-value p {
+      font-size: 0.85rem;
+      margin-bottom: 0;
+      line-height: 1.5;
+    }
+
+    /* ========== GALLERY ========== */
+    .gallery {
+      padding: var(--section-pad) 0;
+      background: var(--off-white);
+    }
+
+    .gallery-header {
+      margin-bottom: 48px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(26, 26, 26, 0.7), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+
+    .gallery-item-label {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 20px;
+      color: var(--white);
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+      z-index: 1;
+      transform: translateY(20px);
+      opacity: 0;
+      transition: all 0.4s ease;
+    }
+
+    .gallery-item:hover .gallery-item-label {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* ========== EQUIPMENT ========== */
+    .equipment {
+      padding: var(--section-pad) 0;
+      background: var(--gray-dark);
+      color: var(--white);
+    }
+
+    .equipment-header {
+      margin-bottom: 48px;
+    }
+
+    .equipment-header .section-title {
+      color: var(--white);
+    }
+
+    .equipment-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .equipment-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 24px;
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 3px solid var(--green);
+      transition: all 0.3s ease;
+    }
+
+    .equipment-item:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateX(8px);
+    }
+
+    .equipment-item svg {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      color: var(--yellow);
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .equipment-item span {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
+
+    /* ========== REFERENCES ========== */
+    .references {
+      padding: var(--section-pad) 0;
+      background: var(--white);
+    }
+
+    .references-header {
+      margin-bottom: 48px;
+    }
+
+    .references-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .reference-card {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 16/10;
+    }
+
+    .reference-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .reference-card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(26, 26, 26, 0.9), rgba(26, 26, 26, 0.1) 70%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 32px;
+    }
+
+    .reference-card h3 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+      letter-spacing: 1px;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .reference-card p {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .reference-card:hover img {
+      transform: scale(1.05);
+    }
+
+    /* ========== RECRUITMENT ========== */
+    .recruitment {
+      padding: var(--section-pad) 0;
+      background: var(--green);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .recruitment::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 600px;
+      height: 600px;
+      border: 2px solid rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .recruitment-inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .recruitment-text h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+      line-height: 1;
+    }
+
+    .recruitment-text p {
+      font-size: 1rem;
+      line-height: 1.8;
+      opacity: 0.9;
+      margin-bottom: 16px;
+    }
+
+    .recruitment-text ul {
+      margin-bottom: 24px;
+    }
+
+    .recruitment-text ul li {
+      padding: 6px 0 6px 24px;
+      position: relative;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .recruitment-text ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 14px;
+      width: 12px;
+      height: 2px;
+      background: var(--yellow);
+    }
+
+    .recruitment-contact {
+      background: rgba(0, 0, 0, 0.15);
+      padding: 32px;
+    }
+
+    .recruitment-contact h3 {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .recruitment-contact p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      margin-bottom: 8px;
+    }
+
+    .recruitment-contact a {
+      color: var(--yellow);
+      transition: opacity 0.3s;
+    }
+
+    .recruitment-contact a:hover {
+      opacity: 0.7;
+    }
+
+    /* ========== CTA ========== */
+    .cta-section {
+      padding: clamp(60px, 10vw, 100px) 0;
+      background-image: url('https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/cf73af63b572468abbdc0dffebb3675f-7a21cabd-f0094c76-1920w.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      position: relative;
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(26, 26, 26, 0.85);
+    }
+
+    .cta-inner {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .cta-inner h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: var(--white);
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+      line-height: 1.1;
+    }
+
+    .cta-inner p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 1.05rem;
+      margin-bottom: 36px;
+      line-height: 1.7;
+    }
+
+    /* ========== CONTACT ========== */
+    .contact {
+      padding: var(--section-pad) 0;
+      background: var(--off-white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+
+    .contact-info-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .contact-card {
+      background: var(--white);
+      padding: 32px;
+      border-bottom: 3px solid var(--green);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    }
+
+    .contact-card-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 6px, 100% 100%, 6px 100%, 0 calc(100% - 6px));
+    }
+
+    .contact-card-icon svg {
+      width: 22px;
+      height: 22px;
+      color: var(--white);
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p,
+    .contact-card a {
+      font-size: 0.95rem;
+      color: var(--gray-mid);
+      line-height: 1.6;
+    }
+
+    .contact-card a {
+      display: block;
+      transition: color 0.3s;
+    }
+
+    .contact-card a:hover {
+      color: var(--green);
+    }
+
+    .contact-map {
+      width: 100%;
+      aspect-ratio: 16/9;
+      background: var(--gray-light);
+      overflow: hidden;
+    }
+
+    .contact-map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      filter: grayscale(0.5);
+      transition: filter 0.4s ease;
+    }
+
+    .contact-map:hover iframe {
+      filter: grayscale(0);
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: var(--black);
+      color: rgba(255, 255, 255, 0.6);
+      padding: 60px 0 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand img {
+      height: 48px;
+      margin-bottom: 16px;
+      filter: brightness(0) invert(1);
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    .footer-nav h4,
+    .footer-contact h4 {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .footer-nav a {
+      display: block;
+      padding: 6px 0;
+      font-size: 0.9rem;
+      transition: color 0.3s, padding-left 0.3s;
+    }
+
+    .footer-nav a:hover {
+      color: var(--green-light);
+      padding-left: 8px;
+    }
+
+    .footer-contact p {
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+
+    .footer-contact a {
+      transition: color 0.3s;
+    }
+
+    .footer-contact a:hover {
+      color: var(--green-light);
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .footer-social a {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.05);
+      transition: all 0.3s;
+    }
+
+    .footer-social a:hover {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .footer-social svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 24px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.8rem;
+    }
+
+    .footer-bottom a {
+      transition: color 0.3s;
+    }
+
+    .footer-bottom a:hover {
+      color: var(--white);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (min-width: 768px) {
+      .nav-desktop {
+        display: flex;
+        gap: clamp(16px, 2.5vw, 32px);
+      }
+
+      .header-cta {
+        display: block;
+      }
+
+      .hamburger {
+        display: none;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 64px;
+      }
+
+      .recruitment-inner {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .gallery-item:first-child {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-stat {
+        padding: clamp(16px, 3vw, 24px);
+      }
+
+      .hero-stat-number {
+        font-size: clamp(1.5rem, 6vw, 2.5rem);
+      }
+
+      .hero-stat-label {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+      }
+
+      .about-values {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .equipment-list {
+        grid-template-columns: 1fr;
+      }
+
+      .references-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-info-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .btn {
+        font-size: 1rem;
+        padding: 14px 24px;
+      }
+
+      .section-title {
+        font-size: clamp(2rem, 8vw, 3rem);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .hero-sub {
+        font-size: 0.9rem;
+      }
+
+      .hero-badge {
+        font-size: 0.75rem;
+        padding: 6px 14px;
+      }
+    }
+
+    /* ========== REDUCED MOTION ========== */
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .hero-bg img {
+        transform: none;
+        animation: none;
+      }
+
+      .reveal,
+      .reveal-left,
+      .reveal-right {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<!-- ==================== HEADER ==================== -->
-<header class="header" id="header">
-  <div class="header-inner">
-    <a href="#" class="header-logo" aria-label="Trifault TP - Accueil">
-      <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/TRIFAULT-LOGO-202w.png" alt="Logo Trifault TP" width="160" height="50">
-    </a>
-    <nav class="nav-desktop" aria-label="Navigation principale">
-      <a href="#accueil">Accueil</a>
-      <a href="#services">Travaux publics</a>
-      <a href="#materiel">Notre Matériel</a>
-      <a href="#recrutement">Carrières</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="header-cta">
-      <a href="tel:0243974071">02 43 97 40 71</a>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<!-- Mobile Menu -->
-<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-  <a href="#accueil" class="mobile-link">Accueil</a>
-  <a href="#services" class="mobile-link">Travaux publics</a>
-  <a href="#materiel" class="mobile-link">Notre Matériel</a>
-  <a href="#recrutement" class="mobile-link">Carrières</a>
-  <a href="#contact" class="mobile-link">Contact</a>
-  <a href="tel:0243974071" class="mobile-phone">02 43 97 40 71</a>
-</div>
-
-<!-- ==================== HERO ==================== -->
-<section class="hero" id="accueil">
-  <div class="hero-visual">
-    <div class="hero-bg">
-      <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/CHARGEUR-DUMPER-8f2baa69-c3cf1e69-1920w.jpeg" alt="Chargeuse et dumper Trifault TP sur chantier" width="1920" height="1080">
-    </div>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <div class="hero-badge">Depuis 1987</div>
-      <h1>
-        TRIFAULT
-        <span class="accent">TRAVAUX PUBLICS</span>
-      </h1>
-      <p class="hero-sub">Expertise et fiabilité pour vos projets de travaux publics</p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">
-          Contactez-nous
-          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a href="#services" class="btn btn-outline">
-          Nos services
-        </a>
-      </div>
-    </div>
-  </div>
-  <div class="hero-stats">
-    <div class="hero-stat">
-      <div class="hero-stat-number">+35</div>
-      <div class="hero-stat-label">Ans d'expérience</div>
-    </div>
-    <div class="hero-stat">
-      <div class="hero-stat-number">1987</div>
-      <div class="hero-stat-label">Année de création</div>
-    </div>
-    <div class="hero-stat">
-      <div class="hero-stat-number">72</div>
-      <div class="hero-stat-label">Sarthe, Pays de la Loire</div>
-    </div>
-    <div class="hero-stat">
-      <div class="hero-stat-number">100%</div>
-      <div class="hero-stat-label">Entreprise familiale</div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== SERVICES ==================== -->
-<section class="services" id="services">
-  <div class="container">
-    <div class="services-header reveal">
-      <div class="tag">Nos expertises</div>
-      <h2 class="section-title">Travaux <span>Publics</span></h2>
-      <p style="max-width:640px;color:var(--gray-mid);font-size:1.05rem;line-height:1.7;">Depuis 1987, TRIFAULT Travaux Publics met à profit ses ressources techniques et humaines pour offrir des solutions innovantes et efficaces, répondant ainsi à toutes les demandes de travaux publics en Pays de la Loire, notamment dans les domaines du terrassement et de l'aménagement urbain.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card reveal" style="transition-delay:0.05s">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><path d="M2 22h20M6 18V4l6-2 6 2v14"/><path d="M10 8h4M10 12h4"/></svg>
-        </div>
-        <h3>Construction de plateformes</h3>
-        <p>Terrassement et préparation de plateformes pour vos projets de construction et d'aménagement.</p>
-      </div>
-      <div class="service-card reveal" style="transition-delay:0.1s">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l2-6h4l2 6-2 6h-4l-2-6z" fill="none"/></svg>
-        </div>
-        <h3>Assainissement et Réseaux Divers</h3>
-        <p>VRD, voiries et réseaux divers, assainissement pour des infrastructures fiables et durables.</p>
-      </div>
-      <div class="service-card reveal" style="transition-delay:0.15s">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3>Préparation de plateformes, GPS</h3>
-        <p>Guidage GPS pour une précision optimale dans la préparation et le nivellement de vos terrains.</p>
-      </div>
-      <div class="service-card reveal" style="transition-delay:0.2s">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><path d="M3 21h18M3 7v14M21 7v14M6 7h12M6 7V4h12v3M9 11h6M9 15h6"/></svg>
-        </div>
-        <h3>Aménagement urbain</h3>
-        <p>Aménagement urbain complet pour des espaces publics fonctionnels et esthétiques.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== ABOUT ==================== -->
-<section class="about" id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-images reveal-left">
-        <div class="about-img" style="aspect-ratio:3/4">
-          <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_5194-02949220-1920w.jpg" alt="Chantier Trifault TP" width="600" height="800" loading="lazy">
-        </div>
-        <div class="about-img" style="aspect-ratio:1/1">
-          <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/image1-1296h.jpeg" alt="Travaux publics Trifault" width="400" height="400" loading="lazy">
-        </div>
-        <div class="about-img" style="aspect-ratio:1/1">
-          <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/561bcefb04e44c198937360e07ced042-1296h.jpg" alt="Engin de chantier Trifault" width="400" height="400" loading="lazy">
-        </div>
-      </div>
-      <div class="about-text reveal-right">
-        <div class="tag">Qui sommes-nous</div>
-        <h2 class="section-title">Une entreprise <span>familiale</span></h2>
-        <p>Chez Trifault TP, nous avons à cœur de préserver un esprit familial tout en étant à l'écoute de nos clients. Chaque projet est unique, c'est pourquoi nous prenons le temps de comprendre vos besoins et d'y répondre de manière personnalisée. Grâce à notre approche humaine et notre proximité, nous avons bâti une relation de confiance durable avec nos clients.</p>
-        <p>Notre équipe, composée de professionnels passionnés, met son expertise à votre service pour vous accompagner à chaque étape de vos travaux. Chez nous, la satisfaction client est une priorité, portée par des valeurs de respect, d'engagement et de convivialité. De plus, nous valorisons profondément nos collaborateurs et favorisons un environnement de travail où chacun peut s'épanouir.</p>
-        <div class="about-values">
-          <div class="about-value">
-            <div class="about-value-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <div>
-              <h4>Fiabilité</h4>
-              <p>+35 ans d'expérience</p>
-            </div>
-          </div>
-          <div class="about-value">
-            <div class="about-value-icon">
-              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <div>
-              <h4>Proximité</h4>
-              <p>Relation de confiance</p>
-            </div>
-          </div>
-          <div class="about-value">
-            <div class="about-value-icon">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            </div>
-            <div>
-              <h4>Engagement</h4>
-              <p>Satisfaction garantie</p>
-            </div>
-          </div>
-          <div class="about-value">
-            <div class="about-value-icon">
-              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </div>
-            <div>
-              <h4>Convivialité</h4>
-              <p>Esprit familial</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== GALLERY ==================== -->
-<section class="gallery" id="realisations">
-  <div class="container">
-    <div class="gallery-header reveal">
-      <div class="tag">Nos chantiers</div>
-      <h2 class="section-title">Réalisations & <span>Références</span></h2>
-    </div>
-    <div class="gallery-grid">
-      <div class="gallery-item reveal">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/POSE-BORDURE-23a49ebf-2f9f3dfd-8645ceb4-1920w.jpeg" alt="Pose de bordure - Trifault TP" width="800" height="600" loading="lazy">
-        <div class="gallery-item-label">Pose de bordure</div>
-      </div>
-      <div class="gallery-item reveal" style="transition-delay:0.05s">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0619-92db89cc-1920w.jpg" alt="Chantier Trifault TP" width="800" height="600" loading="lazy">
-        <div class="gallery-item-label">Chantier en cours</div>
-      </div>
-      <div class="gallery-item reveal" style="transition-delay:0.1s">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/52035121-3BD0-4F04-8DE2-C1F746C807FB-1920w.jpg" alt="Engin de chantier Trifault TP" width="800" height="600" loading="lazy">
-        <div class="gallery-item-label">Matériel sur site</div>
-      </div>
-      <div class="gallery-item reveal" style="transition-delay:0.15s">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0702-815ef5b8-1920w.jpg" alt="Travaux publics Trifault" width="800" height="600" loading="lazy">
-        <div class="gallery-item-label">Travaux publics</div>
-      </div>
-      <div class="gallery-item reveal" style="transition-delay:0.2s">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_5703-1296h.jpg" alt="Réalisation Trifault TP" width="800" height="600" loading="lazy">
-        <div class="gallery-item-label">Aménagement</div>
-      </div>
-      <div class="gallery-item reveal" style="transition-delay:0.25s">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_9463-1920w.jpg" alt="Travaux terrassement Trifault" width="800" height="600" loading="lazy">
-        <div class="gallery-item-label">Terrassement</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== REFERENCES ==================== -->
-<section class="references">
-  <div class="container">
-    <div class="references-header reveal">
-      <div class="tag">Projets récents</div>
-      <h2 class="section-title">Nos <span>Références</span></h2>
-    </div>
-    <div class="references-grid">
-      <div class="reference-card reveal">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0619-92db89cc-1920w.jpg" alt="Logements à Champagné" width="800" height="500" loading="lazy">
-        <div class="reference-card-overlay">
-          <h3>Création et aménagement de 9 logements à Champagné</h3>
-          <p>Terrassement & VRD</p>
-        </div>
-      </div>
-      <div class="reference-card reveal" style="transition-delay:0.1s">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0702-815ef5b8-1920w.jpg" alt="Méthanisation à Montbizot" width="800" height="500" loading="lazy">
-        <div class="reference-card-overlay">
-          <h3>Création d'une méthanisation à Montbizot</h3>
-          <p>Construction de plateforme</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== EQUIPMENT ==================== -->
-<section class="equipment" id="materiel">
-  <div class="container">
-    <div class="equipment-header reveal">
-      <div class="tag" style="color:var(--yellow);border-color:var(--yellow);background:rgba(255,221,0,0.08);">Parc matériel</div>
-      <h2 class="section-title" style="color:var(--white)">Notre <span>Matériel</span></h2>
-      <p style="color:rgba(255,255,255,0.6);max-width:500px;margin-top:8px;">Nous proposons également la location de matériel avec chauffeur, afin de répondre à vos besoins spécifiques.</p>
-    </div>
-    <div class="equipment-list">
-      <div class="equipment-item reveal" style="transition-delay:0.03s">
-        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        <span>Concassage / Criblage</span>
-      </div>
-      <div class="equipment-item reveal" style="transition-delay:0.06s">
-        <svg viewBox="0 0 24 24"><path d="M14 6l-3.2 9.6L7 11 2 22h20L14 6z"/></svg>
-        <span>PELLE — CAT 345C</span>
-      </div>
-      <div class="equipment-item reveal" style="transition-delay:0.09s">
-        <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h12M12 6v12"/></svg>
-        <span>Bulldozer D5 à D7</span>
-      </div>
-      <div class="equipment-item reveal" style="transition-delay:0.12s">
-        <svg viewBox="0 0 24 24"><path d="M2 12s4-8 10-8 10 8 10 8-4 8-10 8-10-8-10-8z"/><circle cx="12" cy="12" r="3"/></svg>
-        <span>Drague Suceuse</span>
-      </div>
-      <div class="equipment-item reveal" style="transition-delay:0.15s">
-        <svg viewBox="0 0 24 24"><path d="M7 17m-2 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0"/><path d="M17 17m-2 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0"/><path d="M5 17H3v-4l2-5h9l4 5h1a2 2 0 0 1 2 2v2h-2"/><path d="M9 17h6"/></svg>
-        <span>Chargeuse 993 / Dumper 777</span>
-      </div>
-      <div class="equipment-item reveal" style="transition-delay:0.18s">
-        <svg viewBox="0 0 24 24"><path d="M14 6l-3.2 9.6L7 11 2 22h20L14 6z"/></svg>
-        <span>Pelle Cat 323D</span>
-      </div>
-      <div class="equipment-item reveal" style="transition-delay:0.21s">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-        <span>Chargeuses à chaînes compactes 299D3</span>
-      </div>
-      <div class="equipment-item reveal" style="transition-delay:0.24s">
-        <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 2v4M8 2v4M16 2v4"/></svg>
-        <span>Bulldozer D5 avec GPS</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== RECRUITMENT ==================== -->
-<section class="recruitment" id="recrutement">
-  <div class="container">
-    <div class="recruitment-inner">
-      <div class="recruitment-text reveal-left">
-        <div class="tag" style="color:var(--white);border-color:var(--white);background:rgba(255,255,255,0.1);">Recrutement</div>
-        <h2>Nous recherchons un mécanicien TP ou agricole expérimenté</h2>
-        <p>Vos principales missions seront :</p>
-        <ul>
-          <li>Réaliser la maintenance préventive</li>
-          <li>Réparer des engins en atelier ou sur chantier</li>
-          <li>Remplacement de pièces</li>
-          <li>Diagnostic</li>
-        </ul>
-        <p><strong>Rémunération motivante</strong></p>
-        <p>Nous rejoindre c'est intégrer une entreprise familiale créée il y a plus de 35 ans !</p>
-      </div>
-      <div class="recruitment-contact reveal-right">
-        <h3>Candidatez</h3>
-        <p>Avec ou sans CV :</p>
-        <p>Mail : <a href="mailto:maxime.trifault@trifault-tp.fr">maxime.trifault@trifault-tp.fr</a></p>
-        <p>Téléphone : <a href="tel:0243974071">02 43 97 40 71</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== CTA ==================== -->
-<section class="cta-section">
-  <div class="container">
-    <div class="cta-inner reveal">
-      <h2>Prenez rapidement contact avec notre entreprise de terrassement</h2>
-      <p>Située à Marolles-Les-Braults, nous offrons des devis gratuits et des conseils personnalisés pour garantir la réussite de vos projets.</p>
-      <a href="#contact" class="btn btn-primary" style="margin:0 auto;">
-        Contactez-nous
-        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="header-logo" aria-label="Trifault TP - Accueil">
+        <img src="logo_triffault_white (1).png" alt="Logo Trifault TP" width="160" height="50">
       </a>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== CONTACT ==================== -->
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="reveal">
-      <div class="tag">Nous trouver</div>
-      <h2 class="section-title">Infos <span>pratiques</span></h2>
-    </div>
-    <div class="contact-grid" style="margin-top:40px;">
-      <div>
-        <div class="contact-info-cards">
-          <div class="contact-card reveal" style="transition-delay:0.05s">
-            <div class="contact-card-icon">
-              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <h3>Adresse</h3>
-            <p>ZA La Touche<br>Marolles les Braults<br>72260, France</p>
-          </div>
-          <div class="contact-card reveal" style="transition-delay:0.1s">
-            <div class="contact-card-icon">
-              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <h3>Téléphone</h3>
-            <a href="tel:0243974071">02 43 97 40 71</a>
-          </div>
-          <div class="contact-card reveal" style="transition-delay:0.15s">
-            <div class="contact-card-icon">
-              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <h3>Email</h3>
-            <a href="mailto:accueil@trifault-tp.fr">accueil@trifault-tp.fr</a>
-          </div>
-          <div class="contact-card reveal" style="transition-delay:0.2s">
-            <div class="contact-card-icon">
-              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            </div>
-            <h3>Entreprise</h3>
-            <p>Société Trifault Travaux Publics</p>
-          </div>
-        </div>
-        <div style="margin-top:24px;">
-          <a href="mailto:accueil@trifault-tp.fr" class="btn btn-dark">
-            Faire un devis
-            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="contact-map reveal">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2634.5!2d0.3180!3d48.2573!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDjCsDE1JzI2LjMiTiAwwrAxOScwNC45IkU!5e0!3m2!1sfr!2sfr!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localisation Trifault TP - ZA La Touche, Marolles les Braults"></iframe>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== FOOTER ==================== -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/TRIFAULT-LOGO-202w.png" alt="Trifault TP" width="160" height="50">
-        <p>Trifault TP, située à Marolles-les-Braults en Sarthe, est un acteur majeur des travaux publics depuis 1987.</p>
-      </div>
-      <div class="footer-nav">
-        <h4>Navigation</h4>
+      <nav class="nav-desktop" aria-label="Navigation principale">
         <a href="#accueil">Accueil</a>
         <a href="#services">Travaux publics</a>
         <a href="#materiel">Notre Matériel</a>
         <a href="#recrutement">Carrières</a>
-        <a href="#contact">Nous contacter</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:0243974071">02 43 97 40 71</a>
       </div>
-      <div class="footer-contact">
-        <h4>Contact</h4>
-        <p>ZA La Touche, Marolles les Braults, 72260</p>
-        <p><a href="tel:0243974071">02 43 97 40 71</a></p>
-        <p><a href="mailto:accueil@trifault-tp.fr">accueil@trifault-tp.fr</a></p>
-        <div class="footer-social">
-          <a href="https://facebook.com/profile.php?id=61562412236676&locale=fr_FR" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#accueil" class="mobile-link">Accueil</a>
+    <a href="#services" class="mobile-link">Travaux publics</a>
+    <a href="#materiel" class="mobile-link">Notre Matériel</a>
+    <a href="#recrutement" class="mobile-link">Carrières</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="tel:0243974071" class="mobile-phone">02 43 97 40 71</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="accueil">
+    <div class="hero-visual">
+      <div class="hero-bg">
+        <img
+          src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/CHARGEUR-DUMPER-8f2baa69-c3cf1e69-1920w.jpeg"
+          alt="Chargeuse et dumper Trifault TP sur chantier" width="1920" height="1080">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">Depuis 1987</div>
+        <h1>
+          TRIFAULT
+          <span class="accent">TRAVAUX PUBLICS</span>
+        </h1>
+        <p class="hero-sub">Expertise et fiabilité pour vos projets de travaux publics</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Contactez-nous
+            <svg viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
           </a>
-          <a href="https://linkedin.com/company/societe-trifault-travaux-publics" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <a href="#services" class="btn btn-outline">
+            Nos services
           </a>
         </div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; 2024 Société Trifault Travaux Publics — Tous droits réservés</span>
-      <div style="display:flex;gap:16px;flex-wrap:wrap;">
-        <a href="#">Mentions légales</a>
-        <a href="#">Vie privée</a>
-        <a href="#">Info cookies</a>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-number">+35</div>
+        <div class="hero-stat-label">Ans d'expérience</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">1987</div>
+        <div class="hero-stat-label">Année de création</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">72</div>
+        <div class="hero-stat-label">Sarthe, Pays de la Loire</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">100%</div>
+        <div class="hero-stat-label">Entreprise familiale</div>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
 
-<!-- ==================== SCRIPTS ==================== -->
-<script>
-// ===== HAMBURGER MENU =====
-const hamburger = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
-const mobileLinks = mobileMenu.querySelectorAll('a');
+  <!-- ==================== SERVICES ==================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header reveal">
+        <div class="tag">Nos expertises</div>
+        <h2 class="section-title">Travaux <span>Publics</span></h2>
+        <p style="max-width:640px;color:var(--gray-mid);font-size:1.05rem;line-height:1.7;">Depuis 1987, TRIFAULT
+          Travaux Publics met à profit ses ressources techniques et humaines pour offrir des solutions innovantes et
+          efficaces, répondant ainsi à toutes les demandes de travaux publics en Pays de la Loire, notamment dans les
+          domaines du terrassement et de l'aménagement urbain.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" style="transition-delay:0.05s">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M2 22h20M6 18V4l6-2 6 2v14" />
+              <path d="M10 8h4M10 12h4" />
+            </svg>
+          </div>
+          <h3>Construction de plateformes</h3>
+          <p>Terrassement et préparation de plateformes pour vos projets de construction et d'aménagement.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.1s">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" />
+              <path d="M8 12l2-6h4l2 6-2 6h-4l-2-6z" fill="none" />
+            </svg>
+          </div>
+          <h3>Assainissement et Réseaux Divers</h3>
+          <p>VRD, voiries et réseaux divers, assainissement pour des infrastructures fiables et durables.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.15s">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3>Préparation de plateformes, GPS</h3>
+          <p>Guidage GPS pour une précision optimale dans la préparation et le nivellement de vos terrains.</p>
+        </div>
+        <div class="service-card reveal" style="transition-delay:0.2s">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M3 21h18M3 7v14M21 7v14M6 7h12M6 7V4h12v3M9 11h6M9 15h6" />
+            </svg>
+          </div>
+          <h3>Aménagement urbain</h3>
+          <p>Aménagement urbain complet pour des espaces publics fonctionnels et esthétiques.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-hamburger.addEventListener('click', () => {
-  const isOpen = mobileMenu.classList.toggle('open');
-  hamburger.classList.toggle('active');
-  hamburger.setAttribute('aria-expanded', isOpen);
-  mobileMenu.setAttribute('aria-hidden', !isOpen);
-  document.body.style.overflow = isOpen ? 'hidden' : '';
-});
+  <!-- ==================== ABOUT ==================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal-left">
+          <div class="about-img" style="aspect-ratio:3/4">
+            <img
+              src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_5194-02949220-1920w.jpg"
+              alt="Chantier Trifault TP" width="600" height="800" loading="lazy">
+          </div>
+          <div class="about-img" style="aspect-ratio:1/1">
+            <img
+              src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/image1-1296h.jpeg"
+              alt="Travaux publics Trifault" width="400" height="400" loading="lazy">
+          </div>
+          <div class="about-img" style="aspect-ratio:1/1">
+            <img
+              src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/561bcefb04e44c198937360e07ced042-1296h.jpg"
+              alt="Engin de chantier Trifault" width="400" height="400" loading="lazy">
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <div class="tag">Qui sommes-nous</div>
+          <h2 class="section-title">Une entreprise <span>familiale</span></h2>
+          <p>Chez Trifault TP, nous avons à cœur de préserver un esprit familial tout en étant à l'écoute de nos
+            clients. Chaque projet est unique, c'est pourquoi nous prenons le temps de comprendre vos besoins et d'y
+            répondre de manière personnalisée. Grâce à notre approche humaine et notre proximité, nous avons bâti une
+            relation de confiance durable avec nos clients.</p>
+          <p>Notre équipe, composée de professionnels passionnés, met son expertise à votre service pour vous
+            accompagner à chaque étape de vos travaux. Chez nous, la satisfaction client est une priorité, portée par
+            des valeurs de respect, d'engagement et de convivialité. De plus, nous valorisons profondément nos
+            collaborateurs et favorisons un environnement de travail où chacun peut s'épanouir.</p>
+          <div class="about-values">
+            <div class="about-value">
+              <div class="about-value-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div>
+                <h4>Fiabilité</h4>
+                <p>+35 ans d'expérience</p>
+              </div>
+            </div>
+            <div class="about-value">
+              <div class="about-value-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div>
+                <h4>Proximité</h4>
+                <p>Relation de confiance</p>
+              </div>
+            </div>
+            <div class="about-value">
+              <div class="about-value-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </div>
+              <div>
+                <h4>Engagement</h4>
+                <p>Satisfaction garantie</p>
+              </div>
+            </div>
+            <div class="about-value">
+              <div class="about-value-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                </svg>
+              </div>
+              <div>
+                <h4>Convivialité</h4>
+                <p>Esprit familial</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-mobileLinks.forEach(link => {
-  link.addEventListener('click', () => {
-    mobileMenu.classList.remove('open');
-    hamburger.classList.remove('active');
-    hamburger.setAttribute('aria-expanded', 'false');
-    mobileMenu.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-  });
-});
+  <!-- ==================== GALLERY ==================== -->
+  <section class="gallery" id="realisations">
+    <div class="container">
+      <div class="gallery-header reveal">
+        <div class="tag">Nos chantiers</div>
+        <h2 class="section-title">Réalisations & <span>Références</span></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img
+            src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/POSE-BORDURE-23a49ebf-2f9f3dfd-8645ceb4-1920w.jpeg"
+            alt="Pose de bordure - Trifault TP" width="800" height="600" loading="lazy">
+          <div class="gallery-item-label">Pose de bordure</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.05s">
+          <img
+            src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0619-92db89cc-1920w.jpg"
+            alt="Chantier Trifault TP" width="800" height="600" loading="lazy">
+          <div class="gallery-item-label">Chantier en cours</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.1s">
+          <img
+            src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/52035121-3BD0-4F04-8DE2-C1F746C807FB-1920w.jpg"
+            alt="Engin de chantier Trifault TP" width="800" height="600" loading="lazy">
+          <div class="gallery-item-label">Matériel sur site</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.15s">
+          <img
+            src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0702-815ef5b8-1920w.jpg"
+            alt="Travaux publics Trifault" width="800" height="600" loading="lazy">
+          <div class="gallery-item-label">Travaux publics</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.2s">
+          <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_5703-1296h.jpg"
+            alt="Réalisation Trifault TP" width="800" height="600" loading="lazy">
+          <div class="gallery-item-label">Aménagement</div>
+        </div>
+        <div class="gallery-item reveal" style="transition-delay:0.25s">
+          <img src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_9463-1920w.jpg"
+            alt="Travaux terrassement Trifault" width="800" height="600" loading="lazy">
+          <div class="gallery-item-label">Terrassement</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-// ===== HEADER SCROLL =====
-const header = document.getElementById('header');
-let lastScroll = 0;
+  <!-- ==================== REFERENCES ==================== -->
+  <section class="references">
+    <div class="container">
+      <div class="references-header reveal">
+        <div class="tag">Projets récents</div>
+        <h2 class="section-title">Nos <span>Références</span></h2>
+      </div>
+      <div class="references-grid">
+        <div class="reference-card reveal">
+          <img
+            src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0619-92db89cc-1920w.jpg"
+            alt="Logements à Champagné" width="800" height="500" loading="lazy">
+          <div class="reference-card-overlay">
+            <h3>Création et aménagement de 9 logements à Champagné</h3>
+            <p>Terrassement & VRD</p>
+          </div>
+        </div>
+        <div class="reference-card reveal" style="transition-delay:0.1s">
+          <img
+            src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/IMG_0702-815ef5b8-1920w.jpg"
+            alt="Méthanisation à Montbizot" width="800" height="500" loading="lazy">
+          <div class="reference-card-overlay">
+            <h3>Création d'une méthanisation à Montbizot</h3>
+            <p>Construction de plateforme</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-window.addEventListener('scroll', () => {
-  const currentScroll = window.scrollY;
-  header.classList.toggle('scrolled', currentScroll > 50);
-  lastScroll = currentScroll;
-}, { passive: true });
+  <!-- ==================== EQUIPMENT ==================== -->
+  <section class="equipment" id="materiel">
+    <div class="container">
+      <div class="equipment-header reveal">
+        <div class="tag" style="color:var(--yellow);border-color:var(--yellow);background:rgba(255,221,0,0.08);">Parc
+          matériel</div>
+        <h2 class="section-title" style="color:var(--white)">Notre <span>Matériel</span></h2>
+        <p style="color:rgba(255,255,255,0.6);max-width:500px;margin-top:8px;">Nous proposons également la location de
+          matériel avec chauffeur, afin de répondre à vos besoins spécifiques.</p>
+      </div>
+      <div class="equipment-list">
+        <div class="equipment-item reveal" style="transition-delay:0.03s">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+          <span>Concassage / Criblage</span>
+        </div>
+        <div class="equipment-item reveal" style="transition-delay:0.06s">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 6l-3.2 9.6L7 11 2 22h20L14 6z" />
+          </svg>
+          <span>PELLE — CAT 345C</span>
+        </div>
+        <div class="equipment-item reveal" style="transition-delay:0.09s">
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="6" width="20" height="12" rx="2" />
+            <path d="M6 12h12M12 6v12" />
+          </svg>
+          <span>Bulldozer D5 à D7</span>
+        </div>
+        <div class="equipment-item reveal" style="transition-delay:0.12s">
+          <svg viewBox="0 0 24 24">
+            <path d="M2 12s4-8 10-8 10 8 10 8-4 8-10 8-10-8-10-8z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+          <span>Drague Suceuse</span>
+        </div>
+        <div class="equipment-item reveal" style="transition-delay:0.15s">
+          <svg viewBox="0 0 24 24">
+            <path d="M7 17m-2 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0" />
+            <path d="M17 17m-2 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0" />
+            <path d="M5 17H3v-4l2-5h9l4 5h1a2 2 0 0 1 2 2v2h-2" />
+            <path d="M9 17h6" />
+          </svg>
+          <span>Chargeuse 993 / Dumper 777</span>
+        </div>
+        <div class="equipment-item reveal" style="transition-delay:0.18s">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 6l-3.2 9.6L7 11 2 22h20L14 6z" />
+          </svg>
+          <span>Pelle Cat 323D</span>
+        </div>
+        <div class="equipment-item reveal" style="transition-delay:0.21s">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18M9 21V9" />
+          </svg>
+          <span>Chargeuses à chaînes compactes 299D3</span>
+        </div>
+        <div class="equipment-item reveal" style="transition-delay:0.24s">
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="6" width="20" height="12" rx="2" />
+            <path d="M12 2v4M8 2v4M16 2v4" />
+          </svg>
+          <span>Bulldozer D5 avec GPS</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-// ===== SCROLL REVEAL (Intersection Observer) =====
-const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  <!-- ==================== RECRUITMENT ==================== -->
+  <section class="recruitment" id="recrutement">
+    <div class="container">
+      <div class="recruitment-inner">
+        <div class="recruitment-text reveal-left">
+          <div class="tag" style="color:var(--white);border-color:var(--white);background:rgba(255,255,255,0.1);">
+            Recrutement</div>
+          <h2>Nous recherchons un mécanicien TP ou agricole expérimenté</h2>
+          <p>Vos principales missions seront :</p>
+          <ul>
+            <li>Réaliser la maintenance préventive</li>
+            <li>Réparer des engins en atelier ou sur chantier</li>
+            <li>Remplacement de pièces</li>
+            <li>Diagnostic</li>
+          </ul>
+          <p><strong>Rémunération motivante</strong></p>
+          <p>Nous rejoindre c'est intégrer une entreprise familiale créée il y a plus de 35 ans !</p>
+        </div>
+        <div class="recruitment-contact reveal-right">
+          <h3>Candidatez</h3>
+          <p>Avec ou sans CV :</p>
+          <p>Mail : <a href="mailto:maxime.trifault@trifault-tp.fr">maxime.trifault@trifault-tp.fr</a></p>
+          <p>Téléphone : <a href="tel:0243974071">02 43 97 40 71</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, {
-  threshold: 0.1,
-  rootMargin: '0px 0px -40px 0px'
-});
+  <!-- ==================== CTA ==================== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <h2>Prenez rapidement contact avec notre entreprise de terrassement</h2>
+        <p>Située à Marolles-Les-Braults, nous offrons des devis gratuits et des conseils personnalisés pour garantir la
+          réussite de vos projets.</p>
+        <a href="#contact" class="btn btn-primary" style="margin:0 auto;">
+          Contactez-nous
+          <svg viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
 
-revealElements.forEach(el => revealObserver.observe(el));
+  <!-- ==================== CONTACT ==================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="reveal">
+        <div class="tag">Nous trouver</div>
+        <h2 class="section-title">Infos <span>pratiques</span></h2>
+      </div>
+      <div class="contact-grid" style="margin-top:40px;">
+        <div>
+          <div class="contact-info-cards">
+            <div class="contact-card reveal" style="transition-delay:0.05s">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <h3>Adresse</h3>
+              <p>ZA La Touche<br>Marolles les Braults<br>72260, France</p>
+            </div>
+            <div class="contact-card reveal" style="transition-delay:0.1s">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <h3>Téléphone</h3>
+              <a href="tel:0243974071">02 43 97 40 71</a>
+            </div>
+            <div class="contact-card reveal" style="transition-delay:0.15s">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <h3>Email</h3>
+              <a href="mailto:accueil@trifault-tp.fr">accueil@trifault-tp.fr</a>
+            </div>
+            <div class="contact-card reveal" style="transition-delay:0.2s">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </div>
+              <h3>Entreprise</h3>
+              <p>Société Trifault Travaux Publics</p>
+            </div>
+          </div>
+          <div style="margin-top:24px;">
+            <a href="mailto:accueil@trifault-tp.fr" class="btn btn-dark">
+              Faire un devis
+              <svg viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-map reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2634.5!2d0.3180!3d48.2573!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDjCsDE1JzI2LjMiTiAwwrAxOScwNC45IkU!5e0!3m2!1sfr!2sfr!4v1"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Localisation Trifault TP - ZA La Touche, Marolles les Braults"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
 
-// ===== SMOOTH SCROLL =====
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function(e) {
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      const headerOffset = 80;
-      const elementPosition = target.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.scrollY - headerOffset;
-      window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
-    }
-  });
-});
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img
+            src="https://le-de.cdn-website.com/9df4d1e9e2b644999dcc24a2aa1b813b/dms3rep/multi/opt/TRIFAULT-LOGO-202w.png"
+            alt="Trifault TP" width="160" height="50">
+          <p>Trifault TP, située à Marolles-les-Braults en Sarthe, est un acteur majeur des travaux publics depuis 1987.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <a href="#accueil">Accueil</a>
+          <a href="#services">Travaux publics</a>
+          <a href="#materiel">Notre Matériel</a>
+          <a href="#recrutement">Carrières</a>
+          <a href="#contact">Nous contacter</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>ZA La Touche, Marolles les Braults, 72260</p>
+          <p><a href="tel:0243974071">02 43 97 40 71</a></p>
+          <p><a href="mailto:accueil@trifault-tp.fr">accueil@trifault-tp.fr</a></p>
+          <div class="footer-social">
+            <a href="https://facebook.com/profile.php?id=61562412236676&locale=fr_FR" target="_blank"
+              rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="https://linkedin.com/company/societe-trifault-travaux-publics" target="_blank"
+              rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 Société Trifault Travaux Publics — Tous droits réservés</span>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;">
+          <a href="#">Mentions légales</a>
+          <a href="#">Vie privée</a>
+          <a href="#">Info cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-// ===== COUNTER ANIMATION =====
-const counters = document.querySelectorAll('.hero-stat-number');
-const counterObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const el = entry.target;
-      const text = el.textContent;
-      const match = text.match(/(\+?)(\d+)(%?)/);
-      if (match) {
-        const prefix = match[1];
-        const target = parseInt(match[2]);
-        const suffix = match[3];
-        let current = 0;
-        const duration = 1500;
-        const step = target / (duration / 16);
-        const animate = () => {
-          current += step;
-          if (current >= target) {
-            el.textContent = prefix + target + suffix;
-          } else {
-            el.textContent = prefix + Math.floor(current) + suffix;
-            requestAnimationFrame(animate);
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    // ===== HAMBURGER MENU =====
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('active');
+      hamburger.setAttribute('aria-expanded', isOpen);
+      mobileMenu.setAttribute('aria-hidden', !isOpen);
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+        mobileMenu.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // ===== HEADER SCROLL =====
+    const header = document.getElementById('header');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.scrollY;
+      header.classList.toggle('scrolled', currentScroll > 50);
+      lastScroll = currentScroll;
+    }, { passive: true });
+
+    // ===== SCROLL REVEAL (Intersection Observer) =====
+    const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // ===== SMOOTH SCROLL =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const headerOffset = 80;
+          const elementPosition = target.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.scrollY - headerOffset;
+          window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ===== COUNTER ANIMATION =====
+    const counters = document.querySelectorAll('.hero-stat-number');
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const text = el.textContent;
+          const match = text.match(/(\+?)(\d+)(%?)/);
+          if (match) {
+            const prefix = match[1];
+            const target = parseInt(match[2]);
+            const suffix = match[3];
+            let current = 0;
+            const duration = 1500;
+            const step = target / (duration / 16);
+            const animate = () => {
+              current += step;
+              if (current >= target) {
+                el.textContent = prefix + target + suffix;
+              } else {
+                el.textContent = prefix + Math.floor(current) + suffix;
+                requestAnimationFrame(animate);
+              }
+            };
+            animate();
           }
-        };
-        animate();
-      }
-      counterObserver.unobserve(el);
-    }
-  });
-}, { threshold: 0.5 });
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
 
-counters.forEach(c => counterObserver.observe(c));
-</script>
+    counters.forEach(c => counterObserver.observe(c));
+  </script>
 </body>
+
 </html>
