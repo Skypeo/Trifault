@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 src/ui-ux-pro-max/scripts/search.py \"construction travaux publics BTP\" --domain style -n 5)",
+      "Bash(where python:*)",
+      "Bash(where python3:*)",
+      "Bash(/c/Users/monke/AppData/Local/Python/bin/python.exe:*)",
+      "WebFetch(domain:www.trifault-travaux-publics.fr)"
+    ]
+  }
+}
